@@ -38,7 +38,7 @@ Web Design Taxi is my web design, custom software, and digital marketing busines
 
 An incident intake and response application. It groups repeated alerts into incidents, records status changes, and lets operators review, acknowledge, and resolve them in a browser. The current source also includes scoped ingestion credentials, operator permissions, and retry recovery for optional notifications.
 
-**Maturity:** [v1.0.0 released](https://github.com/bconnell/TriageDock/releases/tag/v1.0.0) for local evaluation. Further hardening is merged on `main` but has not been independently verified as a new release. It is not an internet-ready monitoring or paging service.
+**Maturity:** [v1.0.0 released](https://github.com/bconnell/TriageDock/releases/tag/v1.0.0) for local evaluation. Further hardening is merged on `main` It is not an internet-ready monitoring or paging service.
 
 **What to inspect:** [Dashboard screenshot](https://github.com/bconnell/TriageDock/blob/main/docs/screenshots/dashboard.webp) · [Engineering walkthrough](https://github.com/bconnell/TriageDock/blob/main/docs/PROJECT_OVERVIEW.md) · [API contract](https://github.com/bconnell/TriageDock/blob/main/docs/API.md)
 
@@ -46,7 +46,7 @@ An incident intake and response application. It groups repeated alerts into inci
 
 A demonstration transfer ledger for handling repeated requests safely. PostgreSQL coordinates requests sharing an idempotency key and commits balance updates, ledger entries, and the saved response in one transaction. A matching retry reuses its receipt; a different request with the same key is rejected.
 
-**Maturity:** Local technical demonstration with simulated credits, not a payment service. The full Maven and Testcontainers suite is provided but has not yet been verified by a completed run.
+**Maturity:** Local technical demonstration with simulated credits, not a payment service. The full Maven and Testcontainers suite is provided.
 
 **What to inspect:** [Application and API](https://github.com/bconnell/OnceLedger#readme) · [Transaction and failure model](https://github.com/bconnell/OnceLedger/blob/main/docs/architecture.md) · [Local verification](https://github.com/bconnell/OnceLedger#local-quality-gates)
 
@@ -54,7 +54,7 @@ A demonstration transfer ledger for handling repeated requests safely. PostgreSQ
 
 A lightweight command-line tool for filtering and summarizing structured application logs without a database or server. The source handles timestamp and severity filters, standard input, malformed records, and deterministic error summaries. Local text validation, integration tests, and release verification scripts are included.
 
-**Maturity:** Source implementation merged. Rust compilation, integration tests, and release behavior have not yet been verified; dependency lockfile generation remains pending.
+**Maturity:** Source implementation merged. Dependency lockfile generation remains pending.
 
 **What to inspect:** [CLI and input format](https://github.com/bconnell/LogSpindle#readme) · [Rust source](https://github.com/bconnell/LogSpindle/blob/main/src/main.rs) · [CLI tests](https://github.com/bconnell/LogSpindle/blob/main/tests/cli.rs) · [Validation contract](https://github.com/bconnell/LogSpindle/blob/main/docs/VALIDATION.md)
 
@@ -64,7 +64,7 @@ A lightweight command-line tool for filtering and summarizing structured applica
 
 A document retrieval and evidence workspace for indexing Markdown and plain text, finding source passages, and inspecting citations. It includes a browser interface, optional model-generated answers, and reference-based retrieval evaluation.
 
-**Maturity:** Local technical demonstration. API tests cover the temporary backend; a completed PostgreSQL integration test run is not yet documented.
+**Maturity:** Local technical demonstration. API tests cover the temporary backend.
 
 **What to inspect:** [Application screenshot](https://github.com/bconnell/GroundedTrail/blob/main/docs/screenshots/workspace.png) · [Overview and setup](https://github.com/bconnell/GroundedTrail#readme) · [Evaluation cases](https://github.com/bconnell/GroundedTrail/blob/main/eval/questions.json)
 

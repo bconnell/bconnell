@@ -54,6 +54,14 @@ My web development, custom software, and digital marketing business. I design, d
 
 Additional public projects demonstrating systems, application, and developer-tool engineering. Each repository documents its actual scope and limitations.
 
+### [CGX1](https://github.com/bconnell/CGX1) · GPU architecture, RTL, C++
+
+An engineering reference for a compact GPU architecture, covering execution, memory, scheduling, graphics, power, and the prototype path. The repository includes design contracts and validation material.
+
+**Maturity:** Architectural and prototype design. **No custom ASIC has been fabricated.** Performance figures are targets, not measured hardware results.
+
+**What to inspect:** [Engineering specification](https://github.com/bconnell/CGX1/blob/main/docs/ENGINEERING_SPEC.md) · [Project status](https://github.com/bconnell/CGX1/blob/main/docs/STATUS.md) · [Validation](https://github.com/bconnell/CGX1/blob/main/docs/VALIDATION.md)
+
 ### [NodeCaliper](https://github.com/bconnell/NodeCaliper) · Rust, local AI benchmarking
 
 A hardware-aware toolkit for local model resource assessment, bounded GGUF inspection, hardware observations, and opt-in benchmark execution with a selected local inference runtime. It is designed for reproducible measurements without requiring a cloud account.
@@ -107,16 +115,6 @@ A document retrieval and evidence workspace for indexing Markdown and plain text
 A REST API for creating, searching, updating, and reporting on leads. It separates HTTP contracts, services, persistence, and database migrations. The repository documents validation with H2-backed tests and PostgreSQL integration tests using Testcontainers. Local portfolio API; a secured gateway is required before public deployment.
 
 **What to inspect:** [API and setup](https://github.com/bconnell/lead-intake-api#readme) · [Validation contract](https://github.com/bconnell/lead-intake-api/blob/main/docs/VALIDATION.md) · [Portfolio scope and limits](https://github.com/bconnell/lead-intake-api/blob/main/docs/PORTFOLIO_COMPLETENESS.md)
-
-### [CGX1](https://github.com/bconnell/CGX1) · GPU architecture, RTL, C++
-
-An engineering reference for a compact GPU architecture, covering execution, memory, scheduling, graphics, power, and the prototype path. The repository includes design contracts and validation material.
-
-**Maturity:** Architectural and prototype design. **No custom ASIC has been fabricated.** Performance figures are targets, not measured hardware results.
-
-**What to inspect:** [Engineering specification](https://github.com/bconnell/CGX1/blob/main/docs/ENGINEERING_SPEC.md) · [Project status](https://github.com/bconnell/CGX1/blob/main/docs/STATUS.md) · [Validation](https://github.com/bconnell/CGX1/blob/main/docs/VALIDATION.md)
-
-
 
 ## Engineering approach
 
